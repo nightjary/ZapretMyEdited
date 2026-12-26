@@ -1,0 +1,51 @@
+﻿=== ZAPRET TEST REPORT ===
+Zapret     : 2.0.0
+Started    : 2026-12-04 00:16:06 +09:00
+Test type  : standard
+IPSet      : loaded
+Configs    : 2 of 2 tested
+Targets    : 16 per config
+Windows    : Майкрософт Windows 10 Pro (build 19045)
+PowerShell : 5.1.19041.6456
+curl       : 8.13.0 (Windows) libcurl/8.13.0 Schannel zlib/1.3.1 WinIDN
+
+Config: general (FAKE TLS AUTO ALT3).bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 93 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 98 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 92 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 96 ms
+  YouTubeWeb           : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 114 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 360 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 110 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:UNSUP | Ping: 353 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 113 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 113 ms
+  CloudflareWeb        : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 95 ms
+  CloudflareCDN        : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 104 ms
+  CloudflareDNS1111    :                                      | Ping: 93 ms
+  CloudflareDNS1001    :                                      | Ping: 101 ms
+  GoogleDNS8888        :                                      | Ping: 116 ms
+  GoogleDNS8844        :                                      | Ping: 115 ms
+
+Config: general (FAKE TLS AUTO ALT4).bat (Type: standard)
+  DiscordMain          : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 92 ms
+  DiscordGateway       : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 97 ms
+  DiscordCDN           : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 93 ms
+  DiscordUpdates       : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 93 ms
+  YouTubeWeb           : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 113 ms
+  YouTubeShort         : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 361 ms
+  YouTubeImage         : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 110 ms
+  YouTubeVideoRedirect : HTTP:UNSUP TLS1.2:OK    TLS1.3:UNSUP | Ping: 354 ms
+  GoogleMain           : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 112 ms
+  GoogleGstatic        : HTTP:OK    TLS1.2:OK    TLS1.3:UNSUP | Ping: 112 ms
+  CloudflareWeb        : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 96 ms
+  CloudflareCDN        : HTTP:ERROR TLS1.2:ERROR TLS1.3:UNSUP | Ping: 105 ms
+  CloudflareDNS1111    :                                      | Ping: 93 ms
+  CloudflareDNS1001    :                                      | Ping: 94 ms
+  GoogleDNS8888        :                                      | Ping: 113 ms
+  GoogleDNS8844        :                                      | Ping: 114 ms
+
+=== ANALYTICS ===
+general (FAKE TLS AUTO ALT3).bat : HTTP OK:  11, ERR:  12, UNSUP:  13, Ping OK:  16, Fail:   0
+general (FAKE TLS AUTO ALT4).bat : HTTP OK:  11, ERR:  12, UNSUP:  13, Ping OK:  16, Fail:   0
+Best strategy: general (FAKE TLS AUTO ALT4).bat

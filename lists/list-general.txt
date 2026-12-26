@@ -1,0 +1,425 @@
+# FILE: list-general.txt
+# ==========================================
+# DNS & CLOUDFLARE
+# ==========================================
+^dns.google
+^dns.quad9.net
+^dns.nextdns.io
+^doh.opendns.com
+^doh.cleanbrowsing.org
+^freedns.controld.com
+^wikimedia-dns.org
+^cloudflare-dns.com
+cloudflare.com
+cloudflare-dns.com
+cloudflare-ech.com
+cloudflareaccess.com
+cloudflareapps.com
+cloudflarebolt.com
+cloudflareclient.com
+cloudflareinsights.com
+cloudflareok.com
+cloudflarepartners.com
+cloudflareportal.com
+cloudflarepreview.com
+cloudflareresolve.com
+cloudflaressl.com
+cloudflarestatus.com
+cloudflarestorage.com
+cloudflarestream.com
+cloudflaretest.com
+encryptedsni.com
+cloudfront.net
+# ==========================================
+# GENERIC CDNs
+# ==========================================
+s3.amazonaws.com
+edgecastcdn.net
+footprint.net
+secure.footprint.net
+llnwd.net
+secure.llnwd.net
+hwcdn.net
+gcdn.co
+g-cdn.net
+cdngc.net
+cdngs.net
+# ==========================================
+# DISCORD (main, media, voice, RTC, CDN, upload)
+# ==========================================
+dis.gd
+discord.app
+discord.co
+discord.com
+discord.design
+discord.dev
+discord.gift
+discord.gifts
+discord.gg
+discord.media
+discord.new
+discord.store
+discord.status
+discord-activities.com
+discordactivities.com
+discordapp.com
+discordapp.net
+discordcdn.com
+discordmerch.com
+discordpartygames.com
+discordsays.com
+discordsez.com
+discordstatus.com
+media.discordapp.net
+images-ext-1.discordapp.net
+images-ext-2.discordapp.net
+cdn.discordapp.com
+updates.discord.com
+gateway.discord.gg
+discordapp.io
+voice.discord.com
+stun.discord.com
+turn.discord.com
+rtc-sfu-finder.discord.com
+discord-attachments-uploads-prd.storage.googleapis.com
+stun.l.google.com
+stun1.l.google.com
+stun2.l.google.com
+stun3.l.google.com
+stun4.l.google.com
+stun.services.mozilla.com
+global.stun.twilio.com
+turn.twilio.com
+frankerfacez.com
+ffzap.com
+betterttv.net
+7tv.app
+7tv.io
+zendesk.com
+wickbot.com
+# ==========================================
+# GOOGLE / YOUTUBE
+# ==========================================
+youtube.com
+youtu.be
+googlevideo.com
+youtubei.googleapis.com
+ytimg.com
+ggpht.com
+live-video.net
+medal.tv
+cdn.medal.tv
+ocsp.digicert.com
+ocsp.verisign.com
+crl.verisign.com
+# ==========================================
+# GITHUB & GITLAB
+# ==========================================
+github.com
+api.github.com
+gist.github.com
+codeload.github.com
+uploads.github.com
+collector.github.com
+alive.github.com
+central.github.com
+raw.githubusercontent.com
+gist.githubusercontent.com
+avatars.githubusercontent.com
+camo.githubusercontent.com
+user-images.githubusercontent.com
+private-user-assets.githubusercontent.com
+release-assets.githubusercontent.com
+objects.githubusercontent.com
+media.githubusercontent.com
+render.githubusercontent.com
+github-registry-files.githubusercontent.com
+pkg-containers.githubusercontent.com
+github.githubassets.com
+gitlab.com
+github-cloud.s3.amazonaws.com
+# ==========================================
+# MINECRAFT / MOJANG
+# ==========================================
+authserver.mojang.com
+sessionserver.mojang.com
+api.mojang.com
+api.minecraftservices.com
+account.mojang.com
+auth.mojang.com
+login.minecraft.net
+session.minecraft.net
+mcoapi.minecraft.net
+resources.download.minecraft.net
+resources.minecraft.net
+assets.mojang.com
+textures.minecraft.net
+skins.minecraft.net
+libraries.minecraft.net
+launcher.mojang.com
+launchermeta.mojang.com
+piston-data.mojang.com
+piston-meta.mojang.com
+minecraft.net
+mojang.com
+status.mojang.com
+minecraftservices.com
+# ==========================================
+# ROBLOX
+# ==========================================
+roblox.com
+auth.roblox.com
+accountsettings.roblox.com
+assetgame.roblox.com
+assetdelivery.roblox.com
+catalog.roblox.com
+avatar.roblox.com
+itemconfiguration.roblox.com
+economy.roblox.com
+apis.roblox.com
+clientsettings.api.roblox.com
+chat.roblox.com
+voice.roblox.com
+friends.roblox.com
+groups.roblox.com
+notifications.roblox.com
+presence.roblox.com
+realtime.roblox.com
+chatmoderation.roblox.com
+studio.roblox.com
+publish.roblox.com
+develop.roblox.com
+devforum.roblox.com
+versioncompatibility.roblox.com
+trades.roblox.com
+translations.roblox.com
+tutorials.roblox.com
+ecs.roblox.com
+gameanalytics.roblox.com
+metrics.roblox.com
+telemetry.roblox.com
+abtesting.roblox.com
+billing.roblox.com
+captcha.roblox.com
+chatrealtime.roblox.com
+client-telemetry.roblox.com
+clientsettingscdn.roblox.com
+contentstore.roblox.com
+followings.roblox.com
+gamepersistence.roblox.com
+games.roblox.com
+graphql.roblox.com
+groupsmoderation.roblox.com
+inventory.roblox.com
+locale.roblox.com
+localizationtables.roblox.com
+matchmaking.roblox.com
+pointbalancing.roblox.com
+premiumfeatures.roblox.com
+privatemessages.roblox.com
+ratings.roblox.com
+search.roblox.com
+tix.roblox.com
+translationservice.roblox.com
+users.roblox.com
+usersmoderation.roblox.com
+web.roblox.com
+wiki.roblox.com
+wire.roblox.com
+clientconfig.roblox.com
+config.roblox.com
+crl.roblox.com
+status.roblox.com
+gamejoin.roblox.com
+client.roblox.com
+contentdelivery.roblox.com
+economycdn.roblox.com
+matchmaking.api.roblox.com
+presence.api.roblox.com
+friends.api.roblox.com
+groups.api.roblox.com
+inventory.api.roblox.com
+catalog.api.roblox.com
+avatar.api.roblox.com
+users.api.roblox.com
+develop.api.roblox.com
+devforum.api.roblox.com
+rbxcdn.com
+t1.rbxcdn.com
+t2.rbxcdn.com
+t3.rbxcdn.com
+t4.rbxcdn.com
+t5.rbxcdn.com
+t6.rbxcdn.com
+t7.rbxcdn.com
+c1.rbxcdn.com
+c2.rbxcdn.com
+c3.rbxcdn.com
+c4.rbxcdn.com
+c5.rbxcdn.com
+images.rbxcdn.com
+thumbnails.rbxcdn.com
+thumbnails.roblox.com
+setup.rbxcdn.com
+setup-cdn.roblox.com
+update-cdn.roblox.com
+api.rbxcdn.com
+cs.rbxcdn.com
+rblx.com
+robloxapp.com
+robloxgames.com
+robloxlabs.com
+rbx.com
+rbxlabs.com
+roblox.qq.com
+roblox.cn
+# ==========================================
+# MADIUM & SCRIPT HUBS
+# ==========================================
+getmadium.xyz
+app.getmadium.xyz
+getmadium.net
+api.getmadium.xyz
+api.getmadium.net
+getmadium.com
+cdn.getmadium.com
+api.getmadium.com
+rscripts.net
+scriptblox.com
+api.scriptblox.com
+robloxscripts.com
+haxhell.com
+haxhell.xyz
+wearedevs.net
+swiftservers.org
+panel.swiftservers
+overhub.dev
+# ==========================================
+# REAL EXECUTOR CDN
+# ==========================================
+fastly.net
+# ==========================================
+# CURSEFORGE
+# ==========================================
+curseforge.com
+api.curseforge.com
+edge.forgecdn.net
+media.forgecdn.net
+mediafilez.forgecdn.net
+cfcore-assets.forgecdn.net
+static-beta.curseforge.com
+support.curseforge.com
+modrinth.com
+# ==========================================
+# MAJESTIC RP & ROCKSTAR
+# ==========================================
+majestic-rp.ru
+majestic.games
+majestic-gta5.com
+majestic-files.com
+rockstargames.com
+socialclub.rockstargames.com
+store.rockstargames.com
+support.rockstargames.com
+supportfiles.rockstargames.com
+activate.rockstargames.com
+signin.rockstargames.com
+rgl.rockstargames.com
+rgl-prod.ros.rockstargames.com
+scui.rockstargames.com
+cdn.sc.rockstargames.com
+rsgedi-vpn.rockstargames.com
+rsg.sc
+gamedownloads.rockstargames.com
+gamedownloads-rockstargames-com.akamaized.net
+prod.cloud.rockstargames.com
+prod.ros.rockstargames.com
+media.rockstargames.com
+patches.rockstargames.com
+# ==========================================
+# GARTIC PHONE
+# ==========================================
+garticphone.com
+api.garticphone.com
+cdn.garticphone.com
+static.garticphone.com
+socket.garticphone.com
+ws.garticphone.com
+# ==========================================
+# KIMI / MOONSHOT AI
+# ==========================================
+kimi.com
+platform.kimi.com
+kimi.ai
+platform.kimi.ai
+api.kimi.ai
+moonshot.ai
+api.moonshot.ai
+moonshot.cn
+api.moonshot.cn
+kimi.moonshot.cn
+# ==========================================
+# INSTAGRAM & META
+# ==========================================
+instagram.com
+i.instagram.com
+graph.instagram.com
+b.i.instagram.com
+mqtt.c10r.instagram.com
+edge-mqtt.facebook.com
+scontent.cdninstagram.com
+cdninstagram.com
+# ==========================================
+# LINKVERTISE / RED-SQUARE
+# ==========================================
+linkvertise.com
+linkvertise.net
+linkvertise.lol
+red-square.space
+# ==========================================
+# TELEGRAM & WHATSAPP
+# ==========================================
+telegram.org
+core.telegram.org
+t.me
+telegram.me
+web.telegram.org
+tdesktop.com
+whatsapp.net
+whatsapp.com
+wa.me
+web.whatsapp.com
+event.whatsapp.com
+v.whatsapp.com
+chat.whatsapp.com
+api.whatsapp.com
+static.whatsapp.net
+mmg.whatsapp.net
+# ==========================================
+# WORK.INK / OPERA / OTHER
+# ==========================================
+work.ink
+gig.workink.click
+opera-download.work.ink
+net.geo.opera.com
+desktop-netinstaller-sub.osp.opera.software
+opera.com
+online-video-cutter.com
+zerogpt.com
+aternos.org
+tampermonkey.org
+tampermonkey.com
+powdertoy.co.uk
+windscribe.net
+windscribe.com
+localizeapi.com
+klipy.com
+olegha77.com
+grok.com
+accounts.x.ai
+assets.grok.com
+rootapp.com
+# ==========================================
+# KIROXGATE API
+# ==========================================
+kiroxgate.site

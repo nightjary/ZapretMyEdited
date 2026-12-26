@@ -1,0 +1,229 @@
+# FILE: list-exclude.txt
+# ==========================================
+# RUSSIAN BANKS & FINANCIAL
+# ==========================================
+alfabank.ru
+gazprombank.ru
+gpb.ru
+dbo-dengi.online
+mtsdengi.ru
+psbank.ru
+bankline.ru
+rosbank.ru
+abr.ru
+rshb.ru
+sber.ru
+sberbank.com
+sberbank.ru
+cdn-tinkoff.ru
+tbank-online.com
+tbank.ru
+t-bank-app.ru
+tochka-tech.com
+tochka.com
+vtb.ru
+# ==========================================
+# RUSSIAN GOV & STATE
+# ==========================================
+gosuslugi.ru
+gov.ru
+nalog.ru
+spb.ru
+mos.ru
+rostaxi.org
+# ==========================================
+# RUSSIAN TECH & SERVICES
+# ==========================================
+mail.ru
+citilink.ru
+yandex.com
+yandex.net
+yandex.org
+yandex.md
+yandex.ru
+yandexadexchange.net
+yandexcloud.net
+yandexcom.net
+yandexmetrica.com
+yandexwebcache.net
+yandexwebcache.org
+yastat.net
+yastatic-net.ru
+yastatic.net
+ya.ru
+adfox.ru
+admetrica.ru
+naydex.net
+turbopages.org
+webvisor.com
+webvisor.org
+donationalerts.com
+vk.com
+vk.ru
+vk.me
+vkvideo.ru
+ok.ru
+mycdn.me
+okcdn.ru
+odkl.ru
+yandex.kz
+mts.ru
+2ip.ru
+boosty.to
+habr.com
+3dnews.ru
+akamaitechnologies.com
+msi.com
+# ==========================================
+# RUSSIAN E-COMMERCE
+# ==========================================
+wb.ru
+geobasket.ru
+paywb.com
+rwb.ru
+wb-basket.ru
+wbbasket.ru
+wbpay.ru
+wibes.ru
+wildberries.ru
+ozon.by
+ozon.com
+ozon.com.by
+ozon.com.kz
+ozon.kz
+ozon.ru
+ozon.tm
+ozone.ru
+ozonru.me
+ozonusercontent.com
+dns-shop.ru
+reg.ru
+# ==========================================
+# GAMING PLATFORMS (native)
+# ==========================================
+steamcommunity.com
+steampowered.com
+steamusercontent.com
+steamcontent.com
+steamstatic.com
+steam.tv
+valvesoftware.com
+steamgames.com
+steam.com
+epicgames.dev
+epicgames.com
+unrealengine.com
+riotgames.com
+riotcdn.net
+leagueoflegends.com
+playvalorant.com
+tanki.su
+lesta.ru
+korabli.su
+tanksblitz.ru
+multimc.org
+pusher.com
+twitch.tv
+# ==========================================
+# GOOGLE AUTH / ACCOUNT / OAUTH (native)
+# ==========================================
+google.com
+google.ru
+accounts.youtube.com
+consent.youtube.com
+gstatic.com
+googleusercontent.com
+recaptcha.net
+oauth2.googleapis.com
+www.googleapis.com
+identitytoolkit.googleapis.com
+securetoken.googleapis.com
+jnn-pa.googleapis.com
+googleapis.ru
+# ==========================================
+# DISCORD UPLOAD BUCKET MUST NOT BE EXCLUDED
+# (handled by Discord Upload rule)
+# ==========================================
+# ==========================================
+# CLOUDFLARE CHALLENGE (native)
+# ==========================================
+challenges.cloudflare.com
+# ==========================================
+# MADIUM, DIGITALOCEAN & BOT-HOSTING (native)
+# ==========================================
+getmadium.xyz
+getmadium.net
+getmadium.com
+digitalocean.com
+digitaloceanspaces.com
+bot-hosting.net
+# ==========================================
+# NATIVE ROUTING
+# ==========================================
+roblox.com
+rblx.com
+rbxcdn.com
+rbxcdn.xyz
+rbxcdn.site
+rbxcdn.tech
+rbxcdn.one
+rbxcdn.today
+rbxcdn.world
+rbxcdn.services
+rbxcdn.work
+rbxcdn.space
+rbxcdn.online
+rbxcdn.store
+rbxcdn.fun
+rbxcdn.biz
+rbxcdn.us
+rbxcdn.org
+rbxcdn.net
+rbxcdn.co
+rbxcdn.me
+rbxcdn.tv
+rbxcdn.cc
+rbxcdn.gg
+rbxcdn.dev
+rbxcdn.io
+xenon.bot
+statbot.net
+qwen.ai
+github.com
+githubusercontent.com
+githubassets.com
+github.io
+github.dev
+githubstatus.com
+github.blog
+githubapp.com
+github.community
+ghcr.io
+projectreal.gg
+projectreal.net
+projectreal.com
+projectreal.io
+projectreal.org
+real-status.support-projectreal.workers.dev
+# ==========================================
+# MICROSOFT / XBOX / WINDOWS UPDATE (native)
+# ==========================================
+microsoft.com
+microsoftonline.com
+msftconnecttest.com
+msftncsi.com
+live.com
+sharepoint.com
+minecraft.net
+xboxlive.com
+xbox.com
+gamepass.com
+windowsupdate.com
+update.microsoft.com
+delivery.mp.microsoft.com
+msedge.net
+azureedge.net
+msecnd.net
+s-microsoft.com
+office.com
+office365.com
